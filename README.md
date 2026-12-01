@@ -4,11 +4,11 @@ An experimental computer vision pipeline for studying the reliability of helmet-
 
 ## Demo
 
-[Watch the project demonstration](demo/ppe_reliability_demo.mp4)
-
 The demo illustrates sustained violation detection,
 temporal confirmation, event management, and key
 experimental findings.
+
+https://github.com/user-attachments/assets/9f6cd87c-9493-4e85-85f0-6625680e7fc6
 
 ## Problem
 
