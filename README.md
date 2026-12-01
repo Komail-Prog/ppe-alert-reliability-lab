@@ -2,6 +2,14 @@
 
 An experimental computer vision pipeline for studying the reliability of helmet-compliance alerts. The focus is the logic between object detections and actionable events, rather than training a new detector.
 
+## Demo
+
+[Watch the project demonstration](demo/ppe_reliability_demo.mp4)
+
+The demo illustrates sustained violation detection,
+temporal confirmation, event management, and key
+experimental findings.
+
 ## Problem
 
 A helmet detection does not necessarily mean a worker is wearing it. A missed detection does not necessarily mean a violation. In video, occlusion, small objects and unstable track IDs can also cause inconsistent decisions and repeated alerts.
