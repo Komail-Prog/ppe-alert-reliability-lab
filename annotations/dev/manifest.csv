@@ -1,0 +1,31 @@
+image_id,source_image,group,persons,helmets,review_status,annotation_issues
+IMG001,images\val\ultralytics-ppe-nov2026-197.jpg,random,2,2,reviewed,Corrected swapped helmet associations: H01 to P02; H02 to P01.
+IMG002,images\val\source-53cbca61c77e1f22da4e9c5a1e6acdb7.jpg,random,10,2,reviewed,Removed source person annotation P07: reviewer confirmed no person is present at this box. Remaining IDs unchanged.
+IMG003,images\val\source-801ff8c7ea69847ba9cc5dcfb4df1892.jpg,random,5,5,reviewed,Excluded original H03 head-region helmet annotation: reviewer confirmed P03 is not wearing a hardhat. H06 retained unchanged.
+IMG004,images\val\ultralytics-ppe-nov2026-500.jpg,random,2,2,reviewed,
+IMG005,images\val\ultralytics-ppe-nov2026-350.jpg,random,1,1,reviewed,
+IMG006,images\val\ultralytics-ppe-nov2026-297.jpg,random,2,2,reviewed,
+IMG007,images\val\ultralytics-ppe-nov2026-071.jpg,random,1,1,reviewed,
+IMG008,images\val\ultralytics-ppe-nov2026-572.jpg,random,1,1,reviewed,
+IMG009,images\val\ultralytics-ppe-nov2026-596.jpg,random,2,0,reviewed,
+IMG010,images\val\source-af366d748c1fb9a8dbe8345ed8bd35c1.jpg,random,4,4,reviewed,
+IMG011,images\val\ultralytics-ppe-nov2026-048.jpg,random,4,2,reviewed,
+IMG012,images\val\ultralytics-ppe-nov2026-624.jpg,random,1,0,reviewed,
+IMG013,images\val\ultralytics-ppe-nov2026-547.jpg,random,1,1,reviewed,
+IMG014,images\val\ultralytics-ppe-nov2026-100.jpg,random,2,2,reviewed,
+IMG015,images\val\ultralytics-ppe-nov2026-648.jpg,random,1,1,reviewed,
+IMG016,images\val\ultralytics-ppe-nov2026-198.jpg,challenge,2,1,reviewed,
+IMG017,images\val\source-ab1fb85dccb8e6325a99fca62a476ef7.jpg,challenge,6,4,reviewed,
+IMG018,images\val\ultralytics-ppe-nov2026-097.jpg,challenge,3,1,reviewed,
+IMG019,images\val\ultralytics-ppe-nov2026-046.jpg,challenge,2,1,reviewed,
+IMG020,images\val\source-ca41ff5d10bb701e0976d54c8acd58d6.jpg,challenge,5,5,reviewed,
+IMG021,images\val\ultralytics-ppe-nov2026-497.jpg,challenge,3,2,reviewed,
+IMG022,images\val\ultralytics-ppe-nov2026-023.jpg,challenge,4,2,reviewed,
+IMG023,images\val\source-93d9c238b1d6487376f089319bed5fc8.jpg,challenge,7,9,needs_correction,P04 confirmed compliant; missing worn-helmet bounding box and association. Requires manual box annotation before complete association evaluation.
+IMG024,images\val\source-63861e8188160ca09d7e331600db6cad.jpg,challenge,5,1,reviewed,P01 confirmed violation despite low image clarity; head_visibility retained as unclear.
+IMG025,images\val\source-ea0ae6faa6f33684ea285af1f6eae79c.jpg,challenge,6,1,reviewed,
+IMG026,images\val\source-8473d8f6d74a556cf5c2ddda99432b04.jpg,challenge,3,1,reviewed,
+IMG027,images\val\ultralytics-ppe-nov2026-697.jpg,challenge,3,2,reviewed,
+IMG028,images\val\source-150feca69395fa769adccdc8e157e935.jpg,challenge,4,1,reviewed,P01 and P04 confirmed violations despite low image clarity; head_visibility retained as unclear.
+IMG029,images\val\source-49167518cb619cd5c12a8f33872f9b7e.jpg,challenge,4,3,reviewed,H03 to P03 association visually confirmed despite helmet extending above person box.
+IMG030,images\val\ultralytics-ppe-nov2026-021.jpg,challenge,2,1,reviewed,

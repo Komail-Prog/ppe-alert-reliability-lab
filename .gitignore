@@ -35,3 +35,5 @@ annotations/dev/review_images/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+demo/final_review.jpg
