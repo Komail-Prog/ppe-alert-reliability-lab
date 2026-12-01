@@ -1,3 +1,4 @@
+
 # Python-generated files
 __pycache__/
 *.py[oc]
@@ -6,5 +7,31 @@ dist/
 wheels/
 *.egg-info
 
+# Testing and development caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
 # Virtual environments
-.venv
+.venv/
+
+# Local models, datasets and experiment outputs
+models/
+data/
+outputs/
+runs/
+
+# Generated annotation images
+annotations/dev/clean_review/
+annotations/dev/review_images/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
